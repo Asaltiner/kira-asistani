@@ -31,7 +31,7 @@ Path("sonuclar").mkdir(exist_ok=True)
 dogru = toplam = kanun_dogru = riskli = 0
 toplam_sure = 0
 
-for no in ["05"]:
+for no in ["02", "03", "04", "05"]:
     print(f"Sözleşme {no} inceleniyor...", flush=True)
     sozlesme = oku(f"testler/sozlesme_{no}.txt")
 
