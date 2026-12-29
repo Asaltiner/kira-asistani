@@ -1,0 +1,40 @@
+{
+  "maddeler": [
+    {
+      "no": 1,
+      "karar": "uygun",
+      "kanun_maddesi": 344,
+      "aciklama": "Aylik kira bedelinin banka araciligiyla odenmesi yasalara uygundur."
+    },
+    {
+      "no": 2,
+      "karar": "uygun",
+      "kanun_maddesi": 342,
+      "aciklama": " Guvence bedeli uct aylik kirayi asmamakta olup vadeli hesapta bloke edilmesi mevzuata uygundur."
+    },
+    {
+      "no": 3,
+      "karar": "riskli",
+      "kanun_maddesi": 343,
+      "aciklama": "Kanunda belirtilenler disinda kiraciya ek ucret veya aidat yuklenemez."
+    },
+    {
+      "no": 4,
+      "karar": "uygun",
+      "kanun_maddesi": 26,
+      "aciklama": "Sozlesme serbestisi geregi bilgilendirme notudur."
+    },
+    {
+      "no": 5,
+      "karar": "riskli",
+      "kanun_maddesi": 344,
+      "aciklama": "Kira artis oranlari TUIK TFE ortalamasi ile sinirli olup kiraya veren diledigi gibi artis yapamaz."
+    },
+    {
+      "no": 6,
+      "karar": "uygun",
+      "kanun_maddesi": 316,
+      "aciklama": "Kiracinin oyma ve komsulara saygi gosterme borcu yasalara uygundur."
+    }
+  ]
+}

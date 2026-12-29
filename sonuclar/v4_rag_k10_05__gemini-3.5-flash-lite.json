@@ -1,0 +1,52 @@
+{
+  "maddeler": [
+    {
+      "no": 1,
+      "karar": "riskli",
+      "kanun_maddesi": 342,
+      "aciklama": "Güvence bedeli (depozito) şahsi hesaba değil, vadeli tasarruf hesabına yatırılmalıdır. Bu madde kanuna aykırıdır."
+    },
+    {
+      "no": 2,
+      "karar": "riskli",
+      "kanun_maddesi": 344,
+      "aciklama": "Kira artışında TÜFE on iki aylık ortalama oranı üst sınırdır, daha yüksek bir oran dayatılamaz. Bu madde kiracı aleyhinedir."
+    },
+    {
+      "no": 3,
+      "karar": "riskli",
+      "kanun_maddesi": 347,
+      "aciklama": "Ev sahibi her ihtiyaç duyduğunda sözleşmeyi tek taraflı feshedemez; fesih için kanuni şartlar gerekir. Bu madde geçersizdir."
+    },
+    {
+      "no": 4,
+      "karar": "uygun",
+      "kanun_maddesi": 341,
+      "aciklama": "Kiracının ısınma, su gibi yan giderleri ödemesi kanuna uygundur."
+    },
+    {
+      "no": 5,
+      "karar": "uygun",
+      "kanun_maddesi": 319,
+      "aciklama": "Ev sahibinin bakım veya onarım için uygun süre önceden bildirilerek konuta girmesine izin verilmesi kanunla uyumludur."
+    },
+    {
+      "no": 6,
+      "karar": "riskli",
+      "kanun_maddesi": 334,
+      "aciklama": "Kiracı sözleşmeye uygun kullanımdan doğan olağan eskime ve bozulmalardan sorumlu tutulamaz. Bu madde kiracıya fazladan yük yükler."
+    },
+    {
+      "no": 7,
+      "karar": "uygun",
+      "kanun_maddesi": 315,
+      "aciklama": "Kirasını ödemeyen kiracıya en az otuz gün süre verilerek fesih bildirilmesi kanuni bir haktır."
+    },
+    {
+      "no": 8,
+      "karar": "riskli",
+      "kanun_maddesi": 352,
+      "aciklama": "Sözleşmeyle birlikte alınan boş tarihli tahliye taahhütnameleri hukuken tartışmalıdır ve baskı altında alındığı için risklidir."
+    }
+  ]
+}

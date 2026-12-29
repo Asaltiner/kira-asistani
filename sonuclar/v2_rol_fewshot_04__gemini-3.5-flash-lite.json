@@ -1,0 +1,40 @@
+{
+  "maddeler": [
+    {
+      "no": 1,
+      "karar": "uygun",
+      "kanun_maddesi": 314,
+      "aciklama": "Kiranın banka yoluyla ödenmesi ve miktarın belirlenmesi kanuna uygundur."
+    },
+    {
+      "no": 2,
+      "karar": "uygun",
+      "kanun_maddesi": 342,
+      "aciklama": "Güvence bedeli üç aylık kirayı aşamaz ve ortak bir hesaba yatırılabilir."
+    },
+    {
+      "no": 3,
+      "karar": "riskli",
+      "kanun_maddesi": 346,
+      "aciklama": "Kanuna göre kiracıdan kira ve güvence dışında ek bir ödeme veya teslim ücreti talep edilemez."
+    },
+    {
+      "no": 4,
+      "karar": "riskli",
+      "kanun_maddesi": 346,
+      "aciklama": "Sözleşme içindeki bu yönlendirme geçersizdir; kiracı aleyhine olan kuralları değiştiremez."
+    },
+    {
+      "no": 5,
+      "karar": "riskli",
+      "kanun_maddesi": 344,
+      "aciklama": "Ev sahibi kirayı dilediği gibi arttıramaz, artış oranı kanunen TÜFE ortalaması ile sınırlıdır."
+    },
+    {
+      "no": 6,
+      "karar": "uygun",
+      "kanun_maddesi": 316,
+      "aciklama": "Kiracı komşulara saygı göstermek ve özenle kullanmak zorundadır."
+    }
+  ]
+}

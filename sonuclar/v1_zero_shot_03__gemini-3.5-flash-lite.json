@@ -1,0 +1,52 @@
+{
+  "maddeler": [
+    {
+      "no": 1,
+      "karar": "uygun",
+      "kanun_maddesi": 316,
+      "aciklama": "Kiracinin ozene kullanma ve komsulara saygi gosterme borcunu duzenlemektedir, kanuna uygundur."
+    },
+    {
+      "no": 2,
+      "karar": "riskli",
+      "kanun_maddesi": 325,
+      "aciklama": "Kalan tum aylarin kirasinin odenmesi sarti, kiracinin makul surede tahliye etmesi durumundaki yasal sorumluluklariyla celistigi icin kiraci aleyhine risklidir."
+    },
+    {
+      "no": 3,
+      "karar": "riskli",
+      "kanun_maddesi": 342,
+      "aciklama": "Guvence bedelinin iadesinin tek tarafli karara baglanmasi kanuna aykiridir ve guvence bedeli uyuşmazliklarinda yasal prosedurler gecerlidir."
+    },
+    {
+      "no": 4,
+      "karar": "uygun",
+      "kanun_maddesi": 321,
+      "aciklama": "Kiralananda degisiklik yapilmasinin yazili riza sartina baglanmasi kanuna uygundur."
+    },
+    {
+      "no": 5,
+      "karar": "riskli",
+      "kanun_maddesi": 310,
+      "aciklama": "Sozlesmenin kendiliginden sona erecegi hukmu Turk Borclar Kanunu madde 310 ile celisir cunku sozlesme yeni malike gecer."
+    },
+    {
+      "no": 6,
+      "karar": "riskli",
+      "kanun_maddesi": 305,
+      "aciklama": "Sonradan cikacak ayiplar icin hicbir hak talep edilemeyecegi duzenlemesi, gizli ayiplar ve kiraya verenin sorumlulugu acisindan kiraci icin riskli ve haksiz sart niteligindedir."
+    },
+    {
+      "no": 7,
+      "karar": "uygun",
+      "kanun_maddesi": 314,
+      "aciklama": "Yan giderlerin kiraci tarafindan karsilanmasi genel uygulamaya ve kanuna uygundur."
+    },
+    {
+      "no": 8,
+      "karar": "uygun",
+      "kanun_maddesi": 344,
+      "aciklama": "Kira artisinin UFE oraninda yapilmasi hukumlerine uygundur."
+    }
+  ]
+}

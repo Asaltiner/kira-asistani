@@ -1,0 +1,52 @@
+{
+  "maddeler": [
+    {
+      "no": 1,
+      "karar": "uygun",
+      "kanun_maddesi": 316,
+      "aciklama": "Kiracinin evi ozenle kullanma ve komsulara saygi gosterme borcu kanuna uygundur."
+    },
+    {
+      "no": 2,
+      "karar": "riskli",
+      "kanun_maddesi": 325,
+      "aciklama": "Evi erken tahliye ederseniz, ev ayni kosullarda kiralanana kadar makul bir sure icin sorumlu olursunuz, tum aylarin kirasini odemek zorunda degilsiniz."
+    },
+    {
+      "no": 3,
+      "karar": "riskli",
+      "kanun_maddesi": 342,
+      "aciklama": "Guvence bedelinin iadesi ev sahibinin tek tarafli kararina baglanamaz, yasal sureler ve kurallar gecerlidir."
+    },
+    {
+      "no": 4,
+      "karar": "uygun",
+      "kanun_maddesi": 321,
+      "aciklama": "Evde degisiklik yapmak icin ev sahibinin yazili izni gereklidir."
+    },
+    {
+      "no": 5,
+      "karar": "riskli",
+      "kanun_maddesi": 351,
+      "aciklama": "Konutun satilmasi sozlesmeyi kendiliginden sona erdirmez, yeni malikin yasal surelerde bildirim yapmasi gerekir."
+    },
+    {
+      "no": 6,
+      "karar": "riskli",
+      "kanun_maddesi": 306,
+      "aciklama": "Sonradan ortaya cikan onemli ayiplar icin kiracinin yasal olarak secimlik ve fesih haklari bulunmaktadir."
+    },
+    {
+      "no": 7,
+      "karar": "uygun",
+      "kanun_maddesi": 341,
+      "aciklama": "Isitma, su ve elektrik gibi kullanma giderlerinin kiraciya ait olmasi kanuna uygundur."
+    },
+    {
+      "no": 8,
+      "karar": "riskli",
+      "kanun_maddesi": 344,
+      "aciklama": "Kira artislarinda UFE degil, tuketici fiyat endeksindeki (TUFE) oniki aylik ortalamalara gore degisim orani sinir olarak uygulanmalidir."
+    }
+  ]
+}

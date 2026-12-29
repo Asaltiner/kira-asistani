@@ -1,0 +1,58 @@
+{
+  "maddeler": [
+    {
+      "no": 1,
+      "karar": "uygun",
+      "kanun_maddesi": 314,
+      "aciklama": "Kira miktarının ve ödeme gününün belirlenmesi kanuna uygundur."
+    },
+    {
+      "no": 2,
+      "karar": "riskli",
+      "kanun_maddesi": 344,
+      "aciklama": "Kira artışı TÜFE ortalamasını geçemez, bu maddeye eklenen 10 puan yasal değildir."
+    },
+    {
+      "no": 3,
+      "karar": "uygun",
+      "kanun_maddesi": 342,
+      "aciklama": "Güvence bedeli üç aylık kirayı aşamaz ve ortak hesaba yatırılması kanuna uygundur."
+    },
+    {
+      "no": 4,
+      "karar": "riskli",
+      "kanun_maddesi": 346,
+      "aciklama": "Kiranın gecikmesi durumunda cezai şart veya günlük ek ücret istenmesi kanuna aykırıdır."
+    },
+    {
+      "no": 5,
+      "karar": "riskli",
+      "kanun_maddesi": 346,
+      "aciklama": "Kiracıdan kira bedeli dışında yenileme veya benzeri adlar altında ek ücret talep edilemez."
+    },
+    {
+      "no": 6,
+      "karar": "uygun",
+      "kanun_maddesi": 317,
+      "aciklama": "Küçük tamirat ve bakım giderlerinin kiracıya ait olması kanunla uyumludur."
+    },
+    {
+      "no": 7,
+      "karar": "uygun",
+      "kanun_maddesi": 319,
+      "aciklama": "Ev sahibinin uygun zamanlarda evi potansiyel alıcılara göstermesi kanuni bir haktır."
+    },
+    {
+      "no": 8,
+      "karar": "uygun",
+      "kanun_maddesi": 347,
+      "aciklama": "Süresinden önce bildirim yapılmazsa sözleşmenin bir yıl uzaması kanuna uygundur."
+    },
+    {
+      "no": 9,
+      "karar": "riskli",
+      "kanun_maddesi": 346,
+      "aciklama": "Kira sözleşmelerinde muacceliyet kaydı yani bir senet ödenmeyince tüm senetlerin vade gününün gelmesi geçersizdir."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "maddeler": [
+    {
+      "no": 1,
+      "karar": "uygun",
+      "kanun_maddesi": 313,
+      "aciklama": "Kira bedelinin zamanında ve bankaya ödeneceğinin kararlaştırılması yasaldır."
+    },
+    {
+      "no": 2,
+      "karar": "riskli",
+      "kanun_maddesi": 344,
+      "aciklama": "Kira artışı TÜFE 12 aylık ortalamayı geçemez, ilave puan eklenmesi geçersizdir."
+    },
+    {
+      "no": 3,
+      "karar": "uygun",
+      "kanun_maddesi": 342,
+      "aciklama": "Güvence bedeli 3 aylık kirayı aşamaz ve onayla vadeli hesaba yatırılır, bu madde kanuna uygundur."
+    },
+    {
+      "no": 4,
+      "karar": "riskli",
+      "kanun_maddesi": 346,
+      "aciklama": "Kiranın gecikmesi durumunda ceza koşulu veya ek bedel istenmesi yasaktır."
+    },
+    {
+      "no": 5,
+      "karar": "riskli",
+      "kanun_maddesi": 346,
+      "aciklama": "Kiracıya kira ve yan giderler dışında ek bir ödeme yükümlülüğü getirilemez."
+    },
+    {
+      "no": 6,
+      "karar": "uygun",
+      "kanun_maddesi": 317,
+      "aciklama": "Küçük temizlik ve bakım giderlerinin kiracıya ait olması kanuna uygundur."
+    },
+    {
+      "no": 7,
+      "karar": "uygun",
+      "kanun_maddesi": 319,
+      "aciklama": "Satış için uygun sürede haber verilerek evin gezdirilmesine izin verilmesi zorunludur."
+    },
+    {
+      "no": 8,
+      "karar": "riskli",
+      "kanun_maddesi": 347,
+      "aciklama": "Konut kiralarında sözleşmenin uzaması için kiracının bildirim süresi en az 15 gündür, 3 ay olamaz."
+    },
+    {
+      "no": 9,
+      "karar": "riskli",
+      "kanun_maddesi": 346,
+      "aciklama": "Kira ödenmediğinde sonraki senetlerin tamamının muaccel (vadesi gelmiş) sayılacağı kuralı geçersizdir."
+    }
+  ]
+}

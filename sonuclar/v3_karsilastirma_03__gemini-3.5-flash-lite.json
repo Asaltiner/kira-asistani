@@ -1,0 +1,52 @@
+{
+  "maddeler": [
+    {
+      "no": 1,
+      "karar": "uygun",
+      "kanun_maddesi": 316,
+      "aciklama": "Kanuna göre kiracı konutu özenle kullanmak ve çevreye saygı göstermek zorundadır. Bu madde kanunla tamamen uyumludur."
+    },
+    {
+      "no": 2,
+      "karar": "riskli",
+      "kanun_maddesi": 325,
+      "aciklama": "Kanunen erken çıkışta ev sahibi yeni kiracı bulana kadar en fazla 3 aylık kira isteyebilir. Kalan tüm ayların istenmesi yasaya aykırıdır."
+    },
+    {
+      "no": 3,
+      "karar": "riskli",
+      "kanun_maddesi": 342,
+      "aciklama": "Depozito iadesine ev sahibi tek başına karar veremez; anlaşmazlıkta mahkeme veya icra müdürlüğü yetkilidir. Bu madde kiracının haklarını kısıtlar."
+    },
+    {
+      "no": 4,
+      "karar": "uygun",
+      "kanun_maddesi": 321,
+      "aciklama": "Kiracı, ev sahibinin yazılı izni olmadan evde esaslı değişiklik yapamaz. Bu kural kanuna uygundur."
+    },
+    {
+      "no": 5,
+      "karar": "riskli",
+      "kanun_maddesi": 310,
+      "aciklama": "Evin satılması durumunda sözleşme kendiliğinden bitmez, yeni ev sahibi sözleşmenin tarafı olur. Bu madde geçersizdir."
+    },
+    {
+      "no": 6,
+      "karar": "riskli",
+      "kanun_maddesi": 305,
+      "aciklama": "Kiracı sonradan ortaya çıkan ve önceden bilinmeyen gizli ayıplar için hak talep edebilir. Bu madde kiracıyı tamamen haksız duruma düşürür."
+    },
+    {
+      "no": 7,
+      "karar": "uygun",
+      "kanun_maddesi": 314,
+      "aciklama": "Elektrik, su ve doğalgaz gibi yan giderler kural olarak kiracıya aittir. Bu madde kanuna uygundur."
+    },
+    {
+      "no": 8,
+      "karar": "riskli",
+      "kanun_maddesi": 344,
+      "aciklama": "Kanuna göre kira artışı ÜFE'ye göre değil, son 12 aylık TÜFE ortalamasına göre yapılır. Bu madde yasal sınırın dışındadır."
+    }
+  ]
+}

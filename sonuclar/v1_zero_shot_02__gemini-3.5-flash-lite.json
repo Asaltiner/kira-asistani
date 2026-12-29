@@ -1,0 +1,58 @@
+{
+  "maddeler": [
+    {
+      "no": 1,
+      "karar": "uygun",
+      "kanun_maddesi": 344,
+      "aciklama": "Kira bedelinin miktari ve odenme sekli usulune uygun ve net olarak belirlenmistir."
+    },
+    {
+      "no": 2,
+      "karar": "riskli",
+      "kanun_maddesi": 344,
+      "aciklama": "Kira artisinda TUFE oranina 10 puan eklenmesi kanuni tavan sinirini astigi icin kiraci acisindan risklidir ve gecersizdir."
+    },
+    {
+      "no": 3,
+      "karar": "uygun",
+      "kanun_maddesi": 342,
+      "aciklama": " Guvence bedeli yasal sinirlar icindedir ve ortak hesap sartina baglanmistir."
+    },
+    {
+      "no": 4,
+      "karar": "riskli",
+      "kanun_maddesi": 346,
+      "aciklama": "Gecikme cezasi adi altinda alinan asiri cezai sartlar kanuna aykiridir."
+    },
+    {
+      "no": 5,
+      "karar": "riskli",
+      "kanun_maddesi": 346,
+      "aciklama": "Kira disinda yenileme adi altinda ek odeme talep edilmesi Turk Borclar Kanunu'na aykiridir."
+    },
+    {
+      "no": 6,
+      "karar": "uygun",
+      "kanun_maddesi": 317,
+      "aciklama": "Kucuk onarimlarin kiraciya ait olmasi kanuna uygundur."
+    },
+    {
+      "no": 7,
+      "karar": "uygun",
+      "kanun_maddesi": 319,
+      "aciklama": "Konutun gosterilmesi hakki yasal sinirlar cercevesinde duzenlenmistir."
+    },
+    {
+      "no": 8,
+      "karar": "uygun",
+      "kanun_maddesi": 347,
+      "aciklama": "Sozlesmenin kendiliginden uzamasi ve bildirim suresi kanuna uygundur."
+    },
+    {
+      "no": 9,
+      "karar": "riskli",
+      "kanun_maddesi": 346,
+      "aciklama": "Kira karsiligi alinan senetlerde muacceliyet kaydi konut kiralarinda kiraci aleyhine gecersiz sayilmaktadir."
+    }
+  ]
+}

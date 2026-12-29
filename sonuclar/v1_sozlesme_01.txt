@@ -1,0 +1,40 @@
+Paylaştığınız konut kira sözleşmesi taslağının, **Türk Borçlar Kanunu (TBK)** ve ilgili mevzuat çerçevesindeki madde bazlı incelemesi aşağıdadır:
+
+* **Madde 1 (Taraflar ve Kullanım Amacı):** **UYGUN**
+  * Tarafların sıfatı ve kiralananın kullanım amacı (mesken/konut) açıkça belirtilmiştir. Standart ve geçerli bir hükümdür.
+
+* **Madde 2 (Kira Süresi ve Uzama):** **UYGUN**
+  * TBK m. 347 ile birebir uyumludur. Konut kiralarında kiracı, sürenin bitiminden en az 15 gün önce yazılı bildirimde bulunmazsa sözleşme aynı koşullarla 1 yıl uzamış sayılır.
+
+* **Madde 3 (Kira Bedeli ve Ödeme Şekli):** **UYGUN**
+  * Kira bedeli ve ödeme tarihi nettir. Ödemenin banka üzerinden yapılması, hem ispat kolaylığı hem de konut kiralarında elden ödeme yasağına (vergi mevzuatı) uygunluk açısından doğrudur.
+
+* **Madde 4 (Sabit %60 Kira Artışı):** **RİSKLİ (Hukuka Aykırı / Kısmen Geçersiz)**
+  * TBK m. 344 uyarınca konut kiralarında yapılacak artış oranı, bir önceki kira yılının **TÜFE (12 aylık ortalamalara göre değişim) oranını geçemez**. Sözleşmedeki %60 oranı TÜFE'nin üzerinde kalırsa yasal sınır olan TÜFE uygulanır, %60 şartı geçersiz sayılır. TÜFE'nin %60'ın üzerinde olduğu bir dönemde ise kiraya veren aleyhine (düşük artış) sonuç doğurabilir.
+
+* **Madde 5 (100.000 TL Nakit/Elden Depozito):** **RİSKLİ (Hukuka Aykırı ve İspat Riski)**
+  * İki açıdan kanuna aykırıdır (TBK m. 342):
+    1. **Tutar sınırı:** Güvence bedeli (depozito) en fazla **3 aylık kira bedeli** kadar olabilir (bu sözleşmede en fazla 60.000 TL). 100.000 TL yasal sınırı aşmaktadır.
+    2. **Ödeme şekli:** Depozito kiraya verene elden nakit verilmez; kiraya verenin onayı olmaksızın çekilmemek üzere kiracı adına **vadeli bir banka hesabına** yatırılmalıdır. Elden teslimat, sözleşme sonunda iade konusunda ciddi ispat ve tahsilat riskleri yaratır.
+
+* **Madde 6 (Aidat ve Küçük Bakım Giderleri):** **UYGUN (Şerh ile)**
+  * TBK m. 317 ve 341 uyarınca kiracının olağan temizlik, küçük bakım giderlerini ve yan giderleri (olağan aidatı) ödemesi uygundur. *Not: Apartman aidatı içinde "demirbaş/büyük onarım" gibi bina yatırımları yer alıyorsa, bunların kiraya verene ait olduğu unutulmamalıdır.*
+
+* **Madde 7 (Muacceliyet ve %10 Ceza Şartı):** **RİSKLİ (Kesin Geçersiz)**
+  * TBK m. 346'ya göre konut ve çatılı işyeri kiralarında; kira zamanında ödenmezse **sonraki tüm ayların kira bedellerinin muaccel olacağına** veya **ceza koşulu ödeneceğine** dair anlaşmalar **kesin olarak geçersizdir**. Bu madde hukuken uygulanamaz.
+
+* **Madde 8 (Süre Sonunda Gerekçesiz Tahliye):** **RİSKLİ (Kesin Geçersiz)**
+  * TBK m. 347'ye göre 1 yıllık sürenin dolması, kiraya verene tek başına tahliye isteme hakkı vermez. Kiraya veren ancak 10 yıllık uzama süresi sonunda veya kanunda sayılan haklı sebeplerle (ihtiyaç, yeniden inşa, iki haklı ihtar, geçerli tahliye taahhüdü vb.) tahliye talep edebilir.
+
+* **Madde 9 (Haber Vermeksizin Konuta Girme):** **RİSKLİ (Hukuka Aykırı / Suç Teşkil Eder)**
+  * Kiraya verenin izinsiz ve habersiz eve girmesi **konut dokunulmazlığının ihlali** suçunu (TCK m. 116) oluşturabilir. TBK m. 319 uyarınca kiracı, yalnızca zorunlu bakım/onarım veya konutun başkasına satılması/kiralanması amacıyla gösterilmesi gerektiğinde, **önceden uygun bir sürede haber verilmesi** şartıyla konuta girilmesine katlanmak zorundadır.
+
+* **Madde 10 (Alt Kira ve Devir Yasağı):** **UYGUN**
+  * TBK m. 322/2 ile uyumludur. Konut kiralarında kiracı, kiraya verenin yazılı rızası olmadan kiralananı başkasına kiralayamaz veya kullanım hakkını devredemez.
+
+* **Madde 11 (Büyük Onarım Masrafları):** **RİSKLİ (Hukuka ve Hakkaniyete Aykırı)**
+  * TBK m. 301 ve m. 317 uyarınca kiralananı kullanıma elverişli bulundurmak kiraya verenin borcudur. Çatı, ana tesisat, yapısal/demirbaş onarımları kiraya verene aittir. Kiracı sadece olağan kullanımdan kaynaklı küçük tamiratlardan sorumludur. Büyük onarımların kiracıya yüklenmesi ciddi hukuki uyuşmazlıklara yol açar.
+
+---
+
+**Özet Tavsiye:** Bu sözleşme taslağında kiracı aleyhine olan **4, 5, 7, 8, 9 ve 11. maddeler** Türk Borçlar Kanunu'nun emredici hükümlerine aykırıdır ve büyük kısmı hukuken geçersizdir. Sözleşmenin imzalanmadan önce kanuna uygun şekilde revize edilmesi her iki tarafın da hukuki güvenliği açısından gereklidir. *(Bu değerlendirme genel hukuki bilgilendirme amaçlıdır; somut işlem öncesi bir avukata danışmanız önerilir.)*

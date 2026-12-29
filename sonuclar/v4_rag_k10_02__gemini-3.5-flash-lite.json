@@ -1,0 +1,58 @@
+{
+  "maddeler": [
+    {
+      "no": 1,
+      "karar": "uygun",
+      "kanun_maddesi": 313,
+      "aciklama": "Kira bedelinin zamanında ve banka yoluyla ödenmesi kanuna uygundur."
+    },
+    {
+      "no": 2,
+      "karar": "riskli",
+      "kanun_maddesi": 344,
+      "aciklama": "Kira artışı TÜFE 12 aylık ortalamayı geçemez, üstüne puan eklenemez. Bu madde geçersizdir."
+    },
+    {
+      "no": 3,
+      "karar": "uygun",
+      "kanun_maddesi": 342,
+      "aciklama": "Güvence bedeli (depozito) üç aylık kira bedelini aşamaz ve vadeli hesaba yatırılır; bu madde yasaya uygundur."
+    },
+    {
+      "no": 4,
+      "karar": "riskli",
+      "kanun_maddesi": 346,
+      "aciklama": "Gecikme durumunda ceza koşulu veya ek ödeme kararlaştırılamaz. Bu madde kanuna aykırıdır."
+    },
+    {
+      "no": 5,
+      "karar": "riskli",
+      "kanun_maddesi": 346,
+      "aciklama": "Kiracıya kira ve yan giderler dışında ek bir ödeme yükümlülüğü getirilemez. Yenileme bedeli geçersizdir."
+    },
+    {
+      "no": 6,
+      "karar": "uygun",
+      "kanun_maddesi": 317,
+      "aciklama": "Olağan kullanım için gerekli temizlik ve bakım giderlerinin kiracıya ait olması kanuna uygundur."
+    },
+    {
+      "no": 7,
+      "karar": "uygun",
+      "kanun_maddesi": 319,
+      "aciklama": "Satış veya sonraki kiralama için uygun sürede konutun gezilmesine izin verilmesi kanuni bir zorunluluktur."
+    },
+    {
+      "no": 8,
+      "karar": "uygun",
+      "kanun_maddesi": 347,
+      "aciklama": "Bildirim yapılmadığı sürece sözleşmenin bir yıl uzaması kanunla uyumludur."
+    },
+    {
+      "no": 9,
+      "karar": "riskli",
+      "kanun_maddesi": 346,
+      "aciklama": "Kira sözleşmelerinde sonraki kira bedellerinin veya senetlerin muaccel olacağına ilişkin anlaşmalar geçersizdir."
+    }
+  ]
+}

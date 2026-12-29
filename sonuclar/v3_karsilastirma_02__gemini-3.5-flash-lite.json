@@ -1,0 +1,58 @@
+{
+  "maddeler": [
+    {
+      "no": 1,
+      "karar": "uygun",
+      "kanun_maddesi": 314,
+      "aciklama": "Kiranın ödeneceği tarih ve yöntem taraflarca belirlenebilir, bu madde kanuna uygundur."
+    },
+    {
+      "no": 2,
+      "karar": "riskli",
+      "kanun_maddesi": 344,
+      "aciklama": "Kira artış oranı TÜFE 12 aylık ortalama sınırı aşamaz. Bu maddeye eklenen 10 puan kiracı aleyhine olduğu için geçersizdir."
+    },
+    {
+      "no": 3,
+      "karar": "uygun",
+      "kanun_maddesi": 342,
+      "aciklama": "Güvence bedeli üç aylık kirayı aşamaz ve ortak bir hesaba yatırılması kanuna uygundur."
+    },
+    {
+      "no": 4,
+      "karar": "riskli",
+      "kanun_maddesi": 120,
+      "aciklama": "Gecikme cezası aşırı yüksek belirlenemez ve kiracı aleyhine ağır cezai şartlar kanunen sınırlıdır."
+    },
+    {
+      "no": 5,
+      "karar": "riskli",
+      "kanun_maddesi": 346,
+      "aciklama": "Kanuna göre kiracıya kira ve yan giderler dışında ek bir ödeme (yenileme bedeli gibi) yüklenemez."
+    },
+    {
+      "no": 6,
+      "karar": "uygun",
+      "kanun_maddesi": 317,
+      "aciklama": "Kiracının konutun küçük onarımlarını yapması kanuna uygundur."
+    },
+    {
+      "no": 7,
+      "karar": "uygun",
+      "kanun_maddesi": 319,
+      "aciklama": "Ev sahibinin satılık veya kiralama için konutu göstermesine izin verilmesi kanuni bir zorunluluktur."
+    },
+    {
+      "no": 8,
+      "karar": "uygun",
+      "kanun_maddesi": 369,
+      "aciklama": "Kiracının fesih bildirim süresi kanuna uygun olarak 15 gün önceden bildirim şartıyla belirlenmiştir."
+    },
+    {
+      "no": 9,
+      "karar": "riskli",
+      "kanun_maddesi": 346,
+      "aciklama": "Kira sözleşmelerinde muacceliyet şartı içeren senetler kiracı aleyhine risk oluşturur ve belirli şartlarda geçersizdir."
+    }
+  ]
+}

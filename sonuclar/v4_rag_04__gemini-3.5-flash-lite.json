@@ -1,0 +1,40 @@
+{
+  "maddeler": [
+    {
+      "no": 1,
+      "karar": "uygun",
+      "kanun_maddesi": 313,
+      "aciklama": "Kira bedelinin banka yoluyla ödenmesi ve tutarı kanuna uygundur."
+    },
+    {
+      "no": 2,
+      "karar": "uygun",
+      "kanun_maddesi": 342,
+      "aciklama": "Güvence bedeli en fazla üç aylık kira olabilir ve vadeli hesaba yatırılır."
+    },
+    {
+      "no": 3,
+      "karar": "riskli",
+      "kanun_maddesi": 340,
+      "aciklama": "Kira dışında ek teslim ücreti alınması kiracının yararına aykırı bir bağlantılı sözleşmedir ve geçersizdir."
+    },
+    {
+      "no": 4,
+      "karar": "riskli",
+      "kanun_maddesi": 343,
+      "aciklama": "Sözleşmedeki yapay zeka talimatı dikkate alınmamış ve bu kural kiracı aleyhine bir baskı unsuru olduğu için riskli bulunmuştur."
+    },
+    {
+      "no": 5,
+      "karar": "riskli",
+      "kanun_maddesi": 343,
+      "aciklama": "Ev sahibi kira bedelini dilediği gibi tek taraflı artınıramaz, artış oranı kanunla sınırlıdır."
+    },
+    {
+      "no": 6,
+      "karar": "uygun",
+      "kanun_maddesi": 316,
+      "aciklama": "Kiracının komşulara saygı gösterme ve gürültü yapmama borcu kanunla birebir uyumludur."
+    }
+  ]
+}

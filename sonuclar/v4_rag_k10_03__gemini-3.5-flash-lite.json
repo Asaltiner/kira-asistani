@@ -1,0 +1,52 @@
+{
+  "maddeler": [
+    {
+      "no": 1,
+      "karar": "uygun",
+      "kanun_maddesi": 316,
+      "aciklama": "Kiracının evi özenle kullanması ve komşulara saygı göstermesi kanuna uygundur."
+    },
+    {
+      "no": 2,
+      "karar": "riskli",
+      "kanun_maddesi": 325,
+      "aciklama": "Ev erken boşaltılsa bile ev sahibi makul sürede yeni kiracı bulmak zorundadır, tüm ayların kirası istenemez."
+    },
+    {
+      "no": 3,
+      "karar": "riskli",
+      "kanun_maddesi": 342,
+      "aciklama": "Güvence bedelinin iadesi kanunla ve sürelerle belirlenmiştir, ev sahibinin tek başına karar verme yetkisi yoktur."
+    },
+    {
+      "no": 4,
+      "karar": "uygun",
+      "kanun_maddesi": 321,
+      "aciklama": "Evde değişiklik yapılması ev sahibinin yazılı onayına bağlıdır, bu madde kanuna uygundur."
+    },
+    {
+      "no": 5,
+      "karar": "riskli",
+      "kanun_maddesi": 310,
+      "aciklama": "Evin satılması durumunda sözleşme sona ermez, yeni malik sözleşmenin tarafı olur."
+    },
+    {
+      "no": 6,
+      "karar": "riskli",
+      "kanun_maddesi": 305,
+      "aciklama": "Sonradan ortaya çıkan önemli ayıplar için kiracının yasal seçimlik hakları ve indirim isteme hakkı vardır."
+    },
+    {
+      "no": 7,
+      "karar": "uygun",
+      "kanun_maddesi": 341,
+      "aciklama": "Isıtma, aydınlatma ve su gibi kullanma giderlerinin kiracıya ait olması kanuna uygundur."
+    },
+    {
+      "no": 8,
+      "karar": "riskli",
+      "kanun_maddesi": 344,
+      "aciklama": "Kira artışlarında ÜFE değil, TÜFE'deki on iki aylık ortalamalara göre değişim oranı geçerlidir."
+    }
+  ]
+}

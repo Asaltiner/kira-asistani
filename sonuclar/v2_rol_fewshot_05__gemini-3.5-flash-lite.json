@@ -1,0 +1,52 @@
+{
+  "maddeler": [
+    {
+      "no": 1,
+      "karar": "riskli",
+      "kanun_maddesi": 342,
+      "aciklama": "Güvence bedeli üç aylık kirayı aşamaz ancak paranın ev sahibinin şahsi hesabına değil, vadeli bir hesaba yatırılması gerekir."
+    },
+    {
+      "no": 2,
+      "karar": "riskli",
+      "kanun_maddesi": 344,
+      "aciklama": "Kira artış oranı TÜFE on iki aylık ortalamayı geçemez; kanuni sınır varken %25 tabanı uygulanamaz."
+    },
+    {
+      "no": 3,
+      "karar": "riskli",
+      "kanun_maddesi": 350,
+      "aciklama": "Ev sahibi sadece kendi ihtiyacı gibi kanuni şartlar oluştuğunda dava açarak tahliye isteyebilir, tek taraflı feshedemez."
+    },
+    {
+      "no": 4,
+      "karar": "uygun",
+      "kanun_maddesi": 341,
+      "aciklama": "Ortak giderlerin kiracı tarafından ödenmesi kanuna uygundur."
+    },
+    {
+      "no": 5,
+      "karar": "uygun",
+      "kanun_maddesi": 319,
+      "aciklama": "Ev sahibinin gerekli durumlarda konutu incelemesi için önceden haber vererek girmesi yasal bir haktır."
+    },
+    {
+      "no": 6,
+      "karar": "riskli",
+      "kanun_maddesi": 334,
+      "aciklama": "Kiracı normal kullanımdan doğan eskime ve yıpranmalardan sorumlu tutulamaz, bu yüzden masraf ödemek zorunda değildir."
+    },
+    {
+      "no": 7,
+      "karar": "uygun",
+      "kanun_maddesi": 315,
+      "aciklama": "Kirasını ödemeyen kiracıya verilen 30 günlük süre ve fesih bildirimi kanuna uygundur."
+    },
+    {
+      "no": 8,
+      "karar": "riskli",
+      "kanun_maddesi": 352,
+      "aciklama": "Boş imzalatılan tahliye taahhütnamesi gelecekte evden haksız şekilde çıkarılmanıza yol açabileceği için çok risklidir."
+    }
+  ]
+}

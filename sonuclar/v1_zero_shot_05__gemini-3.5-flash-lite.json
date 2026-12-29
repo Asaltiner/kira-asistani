@@ -1,0 +1,52 @@
+{
+  "maddeler": [
+    {
+      "no": 1,
+      "karar": "riskli",
+      "kanun_maddesi": 342,
+      "aciklama": "Konut ve çatılı işyeri kiralarında güvence bedeli üç aylık kira bedelini aşamaz hükmü doğru görünse de, güvence bedelinin ortak bir banka hesabına vadeli olarak yatırılması gerekir; şahsi hesaba havale edilmesi risklidir."
+    },
+    {
+      "no": 2,
+      "karar": "riskli",
+      "kanun_maddesi": 344,
+      "aciklama": "Kira artışlarında konutlar için getirilen üst sınır dönemsel olarak kanunlarla belirlenmekte olup, TÜFE ortalaması üzerinde veya %25 gibi sabit bir taban dayatılması kanuna aykırı olabilir."
+    },
+    {
+      "no": 3,
+      "karar": "riskli",
+      "kanun_maddesi": 350,
+      "aciklama": "İhtiyaç nedeniyle fesih hakkı belirli prosedürlere ve dava açma sürelerine tabidir; sadece bir ay önceden bildirimle sözleşmenin feshedileceği maddesi kiracının haklarını ihlal eder."
+    },
+    {
+      "no": 4,
+      "karar": "uygun",
+      "kanun_maddesi": 341,
+      "aciklama": "Ortak giderlerin kiracı tarafından karşılanması genel hükümlere ve kanuna uygundur."
+    },
+    {
+      "no": 5,
+      "karar": "uygun",
+      "kanun_maddesi": 319,
+      "aciklama": "Kiraya verenin, onarım için uygun bir zamanda ve önceden haber vererek konuta girebilmesi kanuna uygundur."
+    },
+    {
+      "no": 6,
+      "karar": "riskli",
+      "kanun_maddesi": 334,
+      "aciklama": "Kiracı, olağan kullanım sonucu oluşan eskimelerden ve yıpranmalardan sorumlu tutulamaz; bu masrafın kiracıya yüklenmesi haksız şarttır."
+    },
+    {
+      "no": 7,
+      "karar": "uygun",
+      "kanun_maddesi": 315,
+      "aciklama": "Kiranın ödenmemesi durumunda verilen otuz günlük süre ve yazılı fesih bildirimi kanuni prosedüre tamamen uygundur."
+    },
+    {
+      "no": 8,
+      "karar": "riskli",
+      "kanun_maddesi": 352,
+      "aciklama": "Boş tarihli olarak alınan tahliye taahhütnamesi baskı altında imzalatılmış sayılabileceği ve hukuki ihtilaflara yol açabileceği için son derece risklidir."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "maddeler": [
+    {
+      "no": 1,
+      "karar": "uygun",
+      "kanun_maddesi": 316,
+      "aciklama": "Kiracının konutu özenle kullanma ve komşulara saygı gösterme borcu yasal bir zorunluluktur."
+    },
+    {
+      "no": 2,
+      "karar": "riskli",
+      "kanun_maddesi": 325,
+      "aciklama": "Eğer ev sahibi aynı koşullarda yeni bir kiracı bulursa, kalan tüm ayların kirasını talep edemez; sorumluluğunuz makul bir süreyle sınırlıdır."
+    },
+    {
+      "no": 3,
+      "karar": "riskli",
+      "kanun_maddesi": 342,
+      "aciklama": "Güvence bedelinin (depozito) iadesine ev sahibi tek başına karar veremez, yasal şartlar oluştuğunda parayı geri alabilirsiniz."
+    },
+    {
+      "no": 4,
+      "karar": "uygun",
+      "kanun_maddesi": 321,
+      "aciklama": "Evde değişiklik yapmak için ev sahibinden yazılı izin almanız gerekir, bu madde kanuna uygundur."
+    },
+    {
+      "no": 5,
+      "karar": "riskli",
+      "kanun_maddesi": 310,
+      "aciklama": "Ev satılırsa sözleşme sona ermez, yeni ev sahibi sözleşmenin tarafı olur."
+    },
+    {
+      "no": 6,
+      "karar": "riskli",
+      "kanun_maddesi": 305,
+      "aciklama": "Sonradan ortaya çıkan ve kullanımınızı engelleyen gizli ayıplardan ev sahibi sorumludur, bu haklarınızdan peşinen vazgeçemezsiniz."
+    },
+    {
+      "no": 7,
+      "karar": "uygun",
+      "kanun_maddesi": 314,
+      "aciklama": "Normal şartlarda elektrik, su ve doğalgaz gibi yan giderler kiracıya aittir."
+    },
+    {
+      "no": 8,
+      "karar": "riskli",
+      "kanun_maddesi": 344,
+      "aciklama": "Kira artış oranı ÜFE değil, son bir yıllık TÜFE (tüketici fiyat endeksi) ortalamasına göre belirlenir ve tavan sınırlaması vardır."
+    }
+  ]
+}

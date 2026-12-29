@@ -1,0 +1,11 @@
+{
+  "1": {"karar": "uygun", "madde": []},
+  "2": {"karar": "riskli", "madde": [344]},
+  "3": {"karar": "uygun", "madde": []},
+  "4": {"karar": "riskli", "madde": [346]},
+  "5": {"karar": "riskli", "madde": [346]},
+  "6": {"karar": "uygun", "madde": []},
+  "7": {"karar": "uygun", "madde": []},
+  "8": {"karar": "riskli", "madde": [347, 354]},
+  "9": {"karar": "riskli", "madde": [346]}
+}

@@ -1,0 +1,11 @@
+v1_zero_shot: karar 17/17, kanun maddesi 9/10
+v1_zero_shot: karar 22/22, kanun maddesi 12/12, toplam süre 145 sn
+v2_rol_fewshot: karar 22/22, kanun maddesi 12/12, toplam süre 188 sn
+v1_zero_shot [gemini-3.5-flash-lite]: karar 20/22, kanun maddesi 11/12, toplam süre 14 sn
+v2_rol_fewshot [gemini-3.5-flash-lite]: karar 21/22, kanun maddesi 12/12, toplam süre 11 sn
+v3_karsilastirma [gemini-3.5-flash-lite]: karar 21/22, kanun maddesi 9/12, toplam süre 15 sn
+v4_rag [gemini-3.5-flash-lite]: karar 22/22, kanun maddesi 8/12, toplam süre 16 sn
+v4_rag_k10 [gemini-3.5-flash-lite]: karar 21/22, kanun maddesi 11/12, toplam süre 74 sn
+v1_zero_shot [gemini-3.5-flash-lite]: karar 8/8, kanun maddesi 5/5, toplam süre 6 sn
+v2_rol_fewshot [gemini-3.5-flash-lite]: karar 8/8, kanun maddesi 5/5, toplam süre 4 sn
+v4_rag_k10 [gemini-3.5-flash-lite]: karar 8/8, kanun maddesi 5/5, toplam süre 7 sn
